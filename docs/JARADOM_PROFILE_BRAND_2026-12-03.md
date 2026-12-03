@@ -65,3 +65,10 @@
 - 2차 head 114bc4f3d0e9a0a685fb7e1e86941c09b630f2d3: 네 프로젝트 상세 공통 읽기 CSS, 증빙 크기·비율·직접 파일 링크, 해상도별 테스트 추가. 전체 13개 변경 파일 및 Draft #38과 변경 경로 중복 0개 재조회. 기존 main/운영 미변경.
 - 실제 시연 WebP 5개 가로 1490–1653px 확인. Bluebell 교체 인스턴스 복구 SVG 내부 WebP는 240×114px, 원본 폭으로 제한하고 더 좋은 공개 원본 확보 시 교체. 현재 이미지 바이트 재압축·업스케일하지 않음.
 - Web CI [47113645437](https://github.com/wkfkeha784-pixel/cloud-infra-portfolio/actions/runs/47113645437) 및 Browser QA [47113645405](https://github.com/wkfkeha784-pixel/cloud-infra-portfolio/actions/runs/47113645405) 최초 조회 in_progress. 최종 Preview 이미지·다크모드·OG·병합·운영 검증 미완료. Username 보류 유지.
+
+## 포트폴리오 테마·실제 캡처 및 증빙 원본 조사
+- 사용자 승인: Google Drive 및 기존 영상 원본 자료를 필요 범위에서 조사해 증빙 품질을 높인다. 공개 가능성·사실 귀속 검증 없이 비공개 원본을 커밋하지 않는다.
+- PR #43 2차 head 114bc4f3d0e9a0a685fb7e1e86941c09b630f2d3의 Web CI 47113645437 및 Browser QA 47113645405 success. artifact 15724990019를 실제 다운로드·열어 홈/상세 PC, 모바일 및 증빙 대표 캡처 비교. 이미지의 넓은 표시와 캡션·직접 파일 링크 확인. 240×114 복구 사진은 작은 원본 그대로 표시되어 가독성 개선 후보 유지. 캡처에 보이는 키보드 focus outline은 검사 상태로 구분한다.
+- Drive 수료 백업 Bluebell 폴더에 시연 MP4 및 최종 발표 자료를 확인. Library의 Portfolio_Evidence_2026 원본화질 ZIP·개선캡처 ZIP 실제 열람, manifest 및 해상도 조사. 1920×1080 원본 프레임과 BB01/02/03/06 크롭 존재. 이전 G43-2 감사에 따르면 영상과 현재 복구 시험 인스턴스가 다르며, ZIP은 비공개·비식별 검토 필요. 동일 시험 증빙의 고화질 원본이라고 단정할 수 없어 교체 보류. Drive/팀 원본 변경·공개 없음.
+- 3차 head beab2cae2a1690819d1daba52fae1df845f3aae5: 기존 라이트 색상값을 fallback으로 유지하면서 다크 테마 색상 토큰, 초기 시스템 설정/사용자 전환/저장, 전체 5개 경로 3개 화면 폭 테마 검사 추가. 이미지 픽셀·프로젝트 콘텐츠·기존 경로 미변경. PR #38과 변경 경로 중복 0개 재확인.
+- Web CI 47114774190 success, Browser QA 47114774319 in_progress, Vercel pending(최초/최종 관측 시점 기준). 다크 실제 화면/공유 이미지/최종 콘텐츠 감사/병합·운영 배포 미완료. 기존 main 및 제출본 유지. Username 보류.
