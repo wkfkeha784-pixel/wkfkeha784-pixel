@@ -31,3 +31,11 @@
 - 기존 PDF/PPTX와 과거 제출본은 수정하지 않는다. 재개 시 별도 브랜치/Preview에서 홈 → 공통 상세 레이아웃 → 네 프로젝트 → 콘텐츠·링크·320/390/768/PC 및 키보드·테마 검증 → CI → 승인 후 병합·배포·운영 검증.
 - 상태: DEFERRED. 사용자 재개 요청 전 구현하지 않는다. 이 기록은 포트폴리오 외부의 프로필 관리 문서에만 저장한다.
 - 블로그 main 배포 Actions [47106378604](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47106378604) completed/success 재확인. 실제 운영 브라우저 확인은 별도.
+
+## Username 전환 사전 감사 — HOLD (2026-12-03)
+- 후보 jaradom784의 등록 가능 여부는 계정 설정에서 최종 확인해야 한다. 현재 Username은 변경하지 않는다.
+- 연결 계정 소유 저장소 7개 목록 재조회. 기존 프로필 저장소 이름과 Pages 저장소 이름, Hugo baseURL, 공개 포트폴리오 및 프로필 링크가 현재 Username에 의존한다.
+- 전환 시 프로필 저장소를 새 Username과 일치시키고 Pages 저장소명 및 baseURL을 정합화해야 한다. 기존 github.io 주소의 지속적인 리디렉션을 전제하지 않는다. 기존 프로젝트 slug는 유지한다.
+- [GitHub Username 변경 영향](https://docs.github.com/en/account-and-profile/concepts/username-changes), [참조](https://docs.github.com/en/account-and-profile/reference/username-reference), [프로필 README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme), [Pages](https://docs.github.com/en/pages/quickstart) 확인. 이전 프로필 링크·mentions·gists 및 서명/커밋 귀속 영향, CODEOWNERS, 원격 URL을 검토한다.
+- 전환 전 로컬 clone/자동화·연결 앱/Vercel Git 연동·공개 링크를 점검하고 기존 작업과 조율한다. 원격 코드 검색이 빈 결과였으므로 전체 참조가 없다고 판단하지 않는다. 자동화 정의 재조회는 도구 오류로 미완료. 실제 블로그 URL의 외부 접속도 이 도구에서 확인되지 않았다.
+- 포트폴리오 동시 작업 중인 상태에서 Username까지 변경하면 계정 전역의 의존성에 영향을 줄 수 있으므로 실제 변경은 조율 후 별도 승인한다. 현 단계에서 저장소/URL/연결 설정은 변경하지 않는다.
