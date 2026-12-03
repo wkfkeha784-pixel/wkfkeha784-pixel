@@ -100,3 +100,8 @@
 - PR #43 이전 f16d2a880a359b66bad1257258d3655e0d132982의 Web CI 47120437849 / Browser QA 47120437731 completed success. 신규 head 789c68965a9224efd2c810fea9bb5f547bb58593: 공통 ProjectImplementation으로 4개 프로젝트의 팀 기능/구현 흐름을 추가하고 Durian의 서비스/배포 아키텍처를 보강. Drive durian.pdf 18쪽 실제 열람(서비스/배포/Waiting Room/CAPTCHA/Terraform/회고). 다른 3개는 현재 공개 소스 및 기존 확인 근거 기반 초안; 각 최종 발표자료 전체 대조 추가 필요. 개인/팀 귀속 및 실제 검증 범위 유지.
 - 공개 WebP 5개 시각 확인. 4개 신규 SVG 선택 영역으로 Durian Kafka 패널 1032×378, 입장/지표 1528×655, Bluebell CPU/메모리 1455×299, 메시지 관리 714×280. 각각 GitHub에서 재조회하여 내장 WebP 바이트가 기존 공개 파일과 일치함을 확인. 원본 링크 유지, 합성/업스케일 없음. 기존 저해상도 복구 사진 및 Target Group 요약 유지. 원본 영상 ZIP 조사에서 영상 자체의 일부 잘림 및 비공개/민감정보 확인; 비공개 원본은 공개하지 않음. 전체 시계열 직접 증빙과 시연 화면의 귀속 구분.
 - Durian/Bluebell 후속 과제 독립 블록 제거 및 회고 마무리, 중요한 시험 제한은 해당 결과 옆에 보존. 기존 탐색 문구 유지. 37개 변경 경로, Labbit #38 중복 0개, main c81ff14273c44e317ec091987959214302562202 유지. 최신 Web CI 47126084482 in_progress, Browser QA 47126084478 pending(관측 시점). 새 패널 실제 렌더, 나머지 발표자료 대조 및 최종 디자인 승인 전 운영 병합하지 않음. Username 보류.
+
+## Bluebell 발표자료 기반 사례집 확장
+- 웹은 첫 화면에 개인 역할·성과를 간결하게, 상세에서 팀 전체 설계·기능·구현·검증을 설명하는 구조로 유지. 제출용 PDF/PPT 원본은 변경하지 않는다.
+- Bluebell_final_presentation.pdf 22쪽 열람 완료. 네트워크 경계·2AZ·NLB·Bastion/NAT, Ansible/Swarm 배포, DB 3노드/Proxy/Cron/S3 Lifecycle, Exporter 및 Alerting, 팀 역할 분담 5개(팀원 실명 제외)를 보강했다. 발표자료 p14의 복제 모드 표현 상충 및 p12/19 Enabled 감지 설명과 최종 통제 시험의 차이는 기록하고 과장하지 않는다. 기존 시험 조건과 성과 유지.
+- PR #43 HEAD aa5f9ce9046137de2a3d00b1977d60bed1c2903e, 변경 37개, PR #38 경로 중복 0개, 기존 main c81ff14273c44e317ec091987959214302562202 유지. 이전 789c6896 Web CI 47126084482 success / Browser QA 47126084478 in_progress. 신규 Web CI 47127035793 in_progress / Browser QA 47127035755 pending. 신규 실제 화면·이미지 최종 검증 및 OneReport/Labbit 발표 원본 대조 남음. 운영 미반영.
