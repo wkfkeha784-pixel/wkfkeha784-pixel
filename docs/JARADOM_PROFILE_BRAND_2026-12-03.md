@@ -18,3 +18,7 @@
 - [PR #6](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel/pull/6) 변경 파일 4개와 diff 검토, 예상 head SHA 일치 조건으로 squash 병합. 병합 커밋 `850bcdb25265dc680e66f96b1e39eb49aaafbe96`.
 - main의 README 및 로고 SVG 재조회로 반영 확인. PR head의 상태 검사와 Actions 실행 목록은 비어 있어 CI PASS로 표시하지 않는다.
 - 다음: 실제 GitHub 프로필 표시 확인, 기술 블로그 브랜드 적용. 기존 블로그 URL·게시글·검색·분류·테마 유지. Username 변경은 계속 보류.
+
+## 사용자 화면 및 블로그 후속
+- 사용자 제공 GitHub 다크모드 화면에서 원형 물고기 아바타, 표시 이름 Jaradom, README 제목·로고와 기존 소개 및 링크 표시 확인. 캡처 범위의 시각 검토 PASS. 로그아웃·모바일 전체 화면 및 링크 클릭은 별도 미검증.
+- 블로그 [PR #15](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/pull/15): PR CI [47105482280](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47105482280) 성공(격리 브라우저 검사 포함), squash 병합 `e84787bd5caf801305ef9eae0c9bf5e5a1c501b4`. main에서 사이트 제목 jaradom 및 기존 baseURL 확인. 운영 배포 [47106378604](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47106378604)는 최초 조회 당시 진행 중. 실제 공개 화면 검증 전 완료로 표시하지 않는다.
