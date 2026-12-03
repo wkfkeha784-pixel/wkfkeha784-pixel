@@ -45,3 +45,9 @@
 - [PR #16](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/pull/16) 생성. 기준 main e84787bd5caf801305ef9eae0c9bf5e5a1c501b4, head fc5a8a2f7bc5b3aa7aecaac369b16b6bbf99f87a. 소개 페이지, footer GitHub 링크, OG/Twitter Card, 공통 1200×630 PNG 및 검증 코드만 변경. 게시글·기존 URL·검색·테마 및 포트폴리오 저장소 변경 없음.
 - OG 원본 PNG는 기존 Google Drive 브랜드 폴더에 저장(https://drive.google.com/file/d/1RA5GOcjv6Pnv0Jz5XIqMq0ldrzzKH3aR/view). 웹용 4색 PNG는 기존 브랜드 컬러와 동일한 구성을 유지하며 3451 bytes, SHA-256 cf0f9c5342c111f5f85aec56d5ac3cd21c90f696711868ac212897d3c4392af0. CI에서 무결성 및 크기 검증하도록 설정.
 - [PR CI 47110905515](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47110905515) 진행 중. 병합·배포·공유 서비스 실제 미리보기 확인은 미완료. 포트폴리오 동시 작업 및 Username 변경은 계속 보류.
+
+## 소개·공유 기능 PR 병합 후속
+- PR #16 CI 47110905515 completed/success, build의 격리 브라우저 및 실제 발행용 빌드 단계 성공 확인. PR deploy는 설계대로 skipped.
+- 예상 head fc5a8a2f7bc5b3aa7aecaac369b16b6bbf99f87a 조건으로 squash 병합: 34f436dd7f30a5193db4f0b001fc3e4676e8c75d. main의 소개 문서, 메타데이터 템플릿 및 OG PNG blob 재조회 완료.
+- 운영 배포 [47111533988](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47111533988)는 최초 조회 시 in_progress. 실제 공개 페이지 및 공유 플랫폼 렌더 확인은 별도.
+- 포트폴리오 동시 작업과 Username 전환은 사용자 결정대로 보류. 기존 브랜드 자산 및 콘텐츠 유지.
