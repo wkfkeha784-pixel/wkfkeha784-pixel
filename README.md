@@ -34,7 +34,7 @@ AWS·OpenStack·Kubernetes 기반 팀 프로젝트에서 인프라를 구성하�
 
 ### [Labbit — 클라우드 가상 실습실 플랫폼](https://cloud-infra-portfolio.vercel.app/projects/labbit)
 
-**Frontend/UI·UX, API/WSS 연동 및 브라우저 검증**을 담당했습니다. 인증·권한, Terminal/File/Live, 파일 충돌과 오류 상태를 점검했으며, 서울–오사카 DR의 전환·복구 절차와 중단 조건을 사전검토하고 있습니다.
+**Frontend/UI·UX, API/WSS 연동 및 브라우저 검증**을 담당했습니다. 인증·권한, Terminal/File/Live, 파일 충돌과 오류 상태를 점검했습니다. 서울–오사카 DR 배포 준비와 복구 안전 조건을 검토하고 컨테이너 이미지 보안 CI를 개선했습니다.
 
 [플랫폼 구현 과정](https://cloud-infra-portfolio.vercel.app/projects/labbit) · [팀 공개 저장소](https://github.com/ktcloud4-SL/labbit-app)
 
@@ -51,6 +51,6 @@ AWS·OpenStack·Kubernetes 기반 팀 프로젝트에서 인프라를 구성하�
 
 - **육군 정보통신 병과 장교** (2020.03–2025.09) — 통신 운용계획, 장비 점검, 현장·인원 조율, 재난 대비 업무
 - **육군사관학교** — 전자공학·군사학 전공, 2020년 졸업
-- **KT Cloud Infrastructure Bootcamp** (2026.05–2026.12 예정) — AWS·OpenStack·Kubernetes 기반 인프라 교육 및 팀 프로젝트
+- **KT Cloud Infrastructure Bootcamp** (2026.05–2026.12, 과정 종료) — AWS·OpenStack·Kubernetes 기반 인프라 교육 및 팀 프로젝트
 - **보유 자격·어학** — 컴퓨터활용능력 2급, G-TELP Level 2(84점)
 
