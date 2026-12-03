@@ -22,3 +22,12 @@
 ## 사용자 화면 및 블로그 후속
 - 사용자 제공 GitHub 다크모드 화면에서 원형 물고기 아바타, 표시 이름 Jaradom, README 제목·로고와 기존 소개 및 링크 표시 확인. 캡처 범위의 시각 검토 PASS. 로그아웃·모바일 전체 화면 및 링크 클릭은 별도 미검증.
 - 블로그 [PR #15](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/pull/15): PR CI [47105482280](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47105482280) 성공(격리 브라우저 검사 포함), squash 병합 `e84787bd5caf801305ef9eae0c9bf5e5a1c501b4`. main에서 사이트 제목 jaradom 및 기존 baseURL 확인. 운영 배포 [47106378604](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47106378604)는 최초 조회 당시 진행 중. 실제 공개 화면 검증 전 완료로 표시하지 않는다.
+
+## 포트폴리오 리디자인 — 승인된 방향, 구현 보류 (2026-12-03)
+- 사용자 승인: 기술 블로그의 미니멀 디자인을 공통 기준으로 하되, 취업용 포트폴리오는 실명 중심, jaradom 로고는 보조 요소로 사용한다. 동시 작업 중이므로 포트폴리오 저장소·Vercel·제출 파일은 변경하지 않는다.
+- 읽기 전용 검토 기준: [portfolio main 6e88db7](https://github.com/wkfkeha784-pixel/cloud-infra-portfolio/tree/6e88db77dcf3fa02e4ad72d66c56896feb62db3c). 재개 시 최신 main과 다른 작업의 변경 사항을 다시 확인한다.
+- 대형 Hero·추천 프로젝트 중복·장식 카드·그라데이션·불필요한 영문 표제를 줄인다. 간결한 소개, 일관된 프로젝트 목록, 경력·학력·자격·연락처, 공통 상세 문서 레이아웃. 블로그와 유사한 타이포그래피·여백·라이트/다크모드, 공식 심볼·파비콘·공유 이미지 적용.
+- React/TypeScript/Vite, Vercel, 기존 URL/앵커, 실제 아키텍처·성과 수치·스크린샷·공개 링크·접근성 테스트 유지. UI 간소화와 기술 콘텐츠 축소를 혼동하지 않는다. [협업 중심 작성 정책](https://github.com/wkfkeha784-pixel/cloud-infra-portfolio/blob/main/docs/PORTFOLIO_STORY_POLICY_20261023.md) 준수. 교육 종료 표기 등 사실 갱신은 재개 시 최신 근거와 대조한다.
+- 기존 PDF/PPTX와 과거 제출본은 수정하지 않는다. 재개 시 별도 브랜치/Preview에서 홈 → 공통 상세 레이아웃 → 네 프로젝트 → 콘텐츠·링크·320/390/768/PC 및 키보드·테마 검증 → CI → 승인 후 병합·배포·운영 검증.
+- 상태: DEFERRED. 사용자 재개 요청 전 구현하지 않는다. 이 기록은 포트폴리오 외부의 프로필 관리 문서에만 저장한다.
+- 블로그 main 배포 Actions [47106378604](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47106378604) completed/success 재확인. 실제 운영 브라우저 확인은 별도.
