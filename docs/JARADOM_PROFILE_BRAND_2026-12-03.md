@@ -39,3 +39,9 @@
 - [GitHub Username 변경 영향](https://docs.github.com/en/account-and-profile/concepts/username-changes), [참조](https://docs.github.com/en/account-and-profile/reference/username-reference), [프로필 README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme), [Pages](https://docs.github.com/en/pages/quickstart) 확인. 이전 프로필 링크·mentions·gists 및 서명/커밋 귀속 영향, CODEOWNERS, 원격 URL을 검토한다.
 - 전환 전 로컬 clone/자동화·연결 앱/Vercel Git 연동·공개 링크를 점검하고 기존 작업과 조율한다. 원격 코드 검색이 빈 결과였으므로 전체 참조가 없다고 판단하지 않는다. 자동화 정의 재조회는 도구 오류로 미완료. 실제 블로그 URL의 외부 접속도 이 도구에서 확인되지 않았다.
 - 포트폴리오 동시 작업 중인 상태에서 Username까지 변경하면 계정 전역의 의존성에 영향을 줄 수 있으므로 실제 변경은 조율 후 별도 승인한다. 현 단계에서 저장소/URL/연결 설정은 변경하지 않는다.
+
+## 블로그 시각 확인 및 소개·공유 개선 (2026-12-03)
+- 사용자 제공 운영 화면(데스크톱 다크모드)에서 jaradom 로고/이름, 기존 계층 카테고리 및 복합 필터, 글 목록(9개 표시)을 확인하고 시각 PASS. 실제 검색 조작·라이트모드·모바일은 이 화면만으로 재검증하지 않는다.
+- [PR #16](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/pull/16) 생성. 기준 main e84787bd5caf801305ef9eae0c9bf5e5a1c501b4, head fc5a8a2f7bc5b3aa7aecaac369b16b6bbf99f87a. 소개 페이지, footer GitHub 링크, OG/Twitter Card, 공통 1200×630 PNG 및 검증 코드만 변경. 게시글·기존 URL·검색·테마 및 포트폴리오 저장소 변경 없음.
+- OG 원본 PNG는 기존 Google Drive 브랜드 폴더에 저장(https://drive.google.com/file/d/1RA5GOcjv6Pnv0Jz5XIqMq0ldrzzKH3aR/view). 웹용 4색 PNG는 기존 브랜드 컬러와 동일한 구성을 유지하며 3451 bytes, SHA-256 cf0f9c5342c111f5f85aec56d5ac3cd21c90f696711868ac212897d3c4392af0. CI에서 무결성 및 크기 검증하도록 설정.
+- [PR CI 47110905515](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47110905515) 진행 중. 병합·배포·공유 서비스 실제 미리보기 확인은 미완료. 포트폴리오 동시 작업 및 Username 변경은 계속 보류.
