@@ -51,3 +51,10 @@
 - 예상 head fc5a8a2f7bc5b3aa7aecaac369b16b6bbf99f87a 조건으로 squash 병합: 34f436dd7f30a5193db4f0b001fc3e4676e8c75d. main의 소개 문서, 메타데이터 템플릿 및 OG PNG blob 재조회 완료.
 - 운영 배포 [47111533988](https://github.com/wkfkeha784-pixel/wkfkeha784-pixel.github.io/actions/runs/47111533988)는 최초 조회 시 in_progress. 실제 공개 페이지 및 공유 플랫폼 렌더 확인은 별도.
 - 포트폴리오 동시 작업과 Username 전환은 사용자 결정대로 보류. 기존 브랜드 자산 및 콘텐츠 유지.
+
+## 포트폴리오 개편 재개 (2026-12-03)
+- 사용자 승인으로 포트폴리오 구현 보류 해제. 블로그 PR #16 main 배포 47111533988의 build/deploy completed success 확인. 운영 소개/공유 미리보기 별도 미검증.
+- 포트폴리오 최신 main c81ff14273c44e317ec091987959214302562202 및 작성 정책 재조회. 기존 Labbit Draft PR #38은 보존한다.
+- [디자인 PR #43](https://github.com/wkfkeha784-pixel/cloud-infra-portfolio/pull/43), head 261d46e13b3dc4875d519243c1f69af17384a4ec, 8개 변경 파일. PR #38과 경로 중복 0개 확인. 기존 main 변경 없음.
+- 1차: 홈 문서형 목록, 공통 헤더/푸터, SVG 로고/파비콘, 블로그 링크. 프로젝트 데이터·상세 내용·기존 테스트 유지, 신규 4개 화면 폭 테스트. 중복 추천 설명 대신 짧은 바로가기만 유지. 기존 ICO 및 OG는 보존.
+- Web CI 47112307648 / Browser QA 47112307645 최초 조회 시 진행 중. 병합·Preview 실제 화면·운영 배포 미완료. 후속: 상세 공통화, 전체 다크모드, OG, 회귀·콘텐츠 검증. Username 변경은 별도 의존성 감사·승인 전 보류.
