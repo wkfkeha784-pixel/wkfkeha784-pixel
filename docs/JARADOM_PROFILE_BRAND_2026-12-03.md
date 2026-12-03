@@ -78,3 +78,9 @@
 - PR #43 3차 head beab2cae2a1690819d1daba52fae1df845f3aae5 Web CI 47114774190 / Browser QA 47114774319 completed success 확인. Artifact 15725300990(32,048,221 bytes) 다운로드 및 1440px/390px 홈+4개 상세 첫 화면 실제 캡처 비교. 다크 배경, 제목·링크·주요 결과·모바일 헤더 시각 확인. 캡처의 h1 포커스 테두리는 자동화 경로 상태이며 장식으로 오인하지 않는다. 전체 스크롤 구간의 다크 시각 검증은 별도.
 - 4차 head 0b6c40369ebaf4ddc834222369a8e7c417f10bbe: Bluebell 제목/요약 변경, 네 프로젝트의 서비스 소개와 실제 결과 분리, 테스트 추가. PR #38의 projects.ts와 portfolio.spec.mjs 등 변경 경로를 피하기 위해 표현 계층 projectPresentation.ts 사용. PR #38과 전체 26개 변경 경로의 중복 0개 확인. 추후 #38 종료 후 중복 제목 정합화 필요.
 - 최신 Browser QA 47115810081 최초 관측 queued, Web CI 및 Vercel 최종 상태 미확인. 최신 소개 변경과 전체 다크 증빙/공유 이미지/콘텐츠 감사·운영 배포는 미완료. 기존 main 및 Drive 원본은 변경하지 않음. Username 보류.
+
+## 회귀 실패 수정 및 전체 다크모드 검증 확대
+- 4차 HEAD 0b6c40369ebaf4ddc834222369a8e7c417f10bbe의 Web CI 47115810139 success, Vercel success, Browser QA 47115810081 failure(102 passed/2 failed). Job 144286370164 로그로 PC·모바일 홈의 기존 Bluebell 3-Tier 기술 설명 누락이 원인임을 확인했다.
+- PR #43에 서비스 설명과 원래 기술 구성 문구를 함께 표시하고, 기존 테스트를 보존한 채 신규 검사를 강화했다. 76b4c703 이후 대비 검사 정규식 오류를 재조회에서 발견하여 de4fc9c2de04545fbd59086c74eea793c5b99728에서 수정. 전체 다크 페이지 이미지 로딩·PC/390px 전체 캡처·일반 텍스트 대비 진단 JSON 추가(진단은 WCAG 전수 인증 아님). 이전 관측에서 PR #38 변경 경로와 중복 0개. main은 c81ff14273c44e317ec091987959214302562202 유지.
+- 포트폴리오 공유 이미지 원본 PNG 1200×630(실명/직무/공식 로고)를 제작·검토하여 [기존 Drive 브랜드 폴더](https://drive.google.com/file/d/1p_wBfl15aigxXinpTvNQTCfB9CPpC8xZ/view)에 저장했다. 원본 SHA-256 97fe6313700f8e08f77c7f61047c22686bdf34f9906de038e9e171b890435585. GitHub 이미지 바이너리 전송 확인 실패로 OG 메타데이터·기존 공개 이미지 미변경. 원본 그대로 전송해 재검증할 것.
+- 최신 CI 관측: [{"id":47118638173,"name":"Web Portfolio CI","status":"in_progress","conclusion":null},{"id":47118638142,"name":"Portfolio Browser QA","status":"in_progress","conclusion":null}]. 최종 전체 다크 캡처·대비 후보·콘텐츠 통합·OG 적용·운영 병합/배포 검증 미완료. 기존 #38, Drive 원본, Username은 변경하지 않았다.
