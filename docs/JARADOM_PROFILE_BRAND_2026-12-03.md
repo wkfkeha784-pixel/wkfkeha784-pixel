@@ -58,3 +58,10 @@
 - [디자인 PR #43](https://github.com/wkfkeha784-pixel/cloud-infra-portfolio/pull/43), head 261d46e13b3dc4875d519243c1f69af17384a4ec, 8개 변경 파일. PR #38과 경로 중복 0개 확인. 기존 main 변경 없음.
 - 1차: 홈 문서형 목록, 공통 헤더/푸터, SVG 로고/파비콘, 블로그 링크. 프로젝트 데이터·상세 내용·기존 테스트 유지, 신규 4개 화면 폭 테스트. 중복 추천 설명 대신 짧은 바로가기만 유지. 기존 ICO 및 OG는 보존.
 - Web CI 47112307648 / Browser QA 47112307645 최초 조회 시 진행 중. 병합·Preview 실제 화면·운영 배포 미완료. 후속: 상세 공통화, 전체 다크모드, OG, 회귀·콘텐츠 검증. Username 변경은 별도 의존성 감사·승인 전 보류.
+
+## 포트폴리오 상세·증빙 디자인 증분
+- 사용자 강조: 증빙 스크린샷을 충분히 크게 표시하되 화질 저하/과도한 확대를 피한다. 원본 종횡비, 직접 파일 열기, 실제 해상도와 출처 보존을 우선한다.
+- PR #43 1차 head 261d46e13b3dc4875d519243c1f69af17384a4ec의 Web CI 47112307648, Browser QA 47112307645 completed/success 및 Vercel commit status success 확인. 실제 Preview 시각 검증은 별도.
+- 2차 head 114bc4f3d0e9a0a685fb7e1e86941c09b630f2d3: 네 프로젝트 상세 공통 읽기 CSS, 증빙 크기·비율·직접 파일 링크, 해상도별 테스트 추가. 전체 13개 변경 파일 및 Draft #38과 변경 경로 중복 0개 재조회. 기존 main/운영 미변경.
+- 실제 시연 WebP 5개 가로 1490–1653px 확인. Bluebell 교체 인스턴스 복구 SVG 내부 WebP는 240×114px, 원본 폭으로 제한하고 더 좋은 공개 원본 확보 시 교체. 현재 이미지 바이트 재압축·업스케일하지 않음.
+- Web CI [47113645437](https://github.com/wkfkeha784-pixel/cloud-infra-portfolio/actions/runs/47113645437) 및 Browser QA [47113645405](https://github.com/wkfkeha784-pixel/cloud-infra-portfolio/actions/runs/47113645405) 최초 조회 in_progress. 최종 Preview 이미지·다크모드·OG·병합·운영 검증 미완료. Username 보류 유지.
